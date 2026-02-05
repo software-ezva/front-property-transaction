@@ -18,6 +18,7 @@ import { useUser } from "@auth0/nextjs-auth0";
 import { ENDPOINTS } from "@/lib/constants";
 import { apiClient } from "@/lib/api-internal";
 import { ProfessionalType } from "@/types/professionals";
+import { ENTERPRISE } from "@/utils/enterprise";
 import { getDashboardRoute, PROFILE_TYPES } from "@/lib/profile-utils";
 
 type UserRole =
@@ -194,7 +195,7 @@ export default function RoleSelectionClient() {
         <div className="text-center mb-8">
           <Link href="/" className="inline-block mb-6">
             <h1 className="text-2xl font-bold text-primary font-primary">
-              PropManager
+              {ENTERPRISE.name}
             </h1>
           </Link>
           <h2 className="text-2xl font-bold text-foreground mb-2">

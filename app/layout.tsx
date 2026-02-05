@@ -6,17 +6,19 @@ import { ErrorNotificationProvider } from "@/hooks/use-error-notification";
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: "PropManager - Real Estate Management Platform",
+  title: "Home Connect - Smart Real Estate Transaction Coordination",
   description:
-    "The comprehensive platform for real estate agents and clients. Manage properties, transactions, and business relationships efficiently.",
+    "The ultimate transaction coordinator for real estate professionals. Streamline your property transactions with guided workflows, customizable checklists, and document management.",
   keywords: [
     "real estate",
+    "transaction coordinator",
     "property management",
-    "transactions",
+    "workflow automation",
+    "checklists",
+    "document management",
     "agents",
-    "clients",
   ],
-  authors: [{ name: "PropManager Team" }],
+  authors: [{ name: "Home Connect Team" }],
 };
 
 export const viewport: Viewport = {
@@ -29,6 +31,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+
   return (
     <html lang="en">
       <body className="antialiased">
